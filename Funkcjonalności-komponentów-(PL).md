@@ -27,8 +27,21 @@
 - książeczka adresowa (może)
 - musi być zabezpieczone (token JWT, tylko admin), najlepiej token w headerze Authorization
 
-#PakaFlow
+# PakaFlow
 - zmiana stanów: (AT_SENDER, AT_COURIER, ASSIGNED_TO_COURIER, ASSIGNED_TO_WAREHOUSE, AT_WAREHOUSE, DELIVERED)
 - obliczanie adresu docelowego i źródłowego
 - opłacanie
 - próby doręczenia (OSOBNO!)
+- obserwowanie przesyłek, listy obserwowanych
+- pokazywanie paczek do zwrotu
+
+# Frontend
+- okna modalne (boostrap)
+- ogólny layout strony
+- ngx-loading-bar
+- informacje o użytkowniku z endpointa!
+- ogólny exception handling (interface)
+- 403 przekierowuje do strony logowania (z backurl)
+
+# Luźnie myśli i pomysły
+- zniżki dla stałych klientów
