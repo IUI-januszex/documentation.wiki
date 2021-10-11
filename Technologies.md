@@ -6,7 +6,7 @@
 - C# and Dot Net Core
 - PostgreSQL
 - RabbitMQ
-- Redis as a cache (maybe)
+- Redis as a cache
 - Eureka (maybe)
 
 ## Frontend
