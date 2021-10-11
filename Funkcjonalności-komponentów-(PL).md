@@ -34,6 +34,7 @@
 - próby doręczenia (OSOBNO!)
 - obserwowanie przesyłek, listy obserwowanych
 - pokazywanie paczek do zwrotu
+- przesuwanie terminu przybycia kuriera (potrzebny pin)
 
 # Frontend
 - okna modalne (boostrap)
