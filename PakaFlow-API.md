@@ -25,7 +25,7 @@ price:number
 
 ## POST /api/parcel-type
 ### Args
-Request body:
+Request body: \
 `{
 name:string,
 description:string,
@@ -42,8 +42,8 @@ price:number
 
 ## PUT /api/parcel-type/{id}
 ### Args
-Request param: id
-Request body:
+Request param: id \
+Request body: \
 `{
 name:string,
 description:string,
@@ -61,8 +61,8 @@ empty body
 ## PUT /api/parcel-type/{id}/change-state
 Disables or enables given parcel type.
 ### Args
-Request param: id
-Request body:
+Request param: id \
+Request body: \
 `{
 isActive:boolean
 }`
