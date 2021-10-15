@@ -70,7 +70,7 @@ isActive:boolean
 empty body
 
 ## GET /api/parcel-type/{id}/parcel-count
-Return count of parcels with the given type
+Returns count of parcels with the given type
 ### Args
 Request param: id
 ### Response
