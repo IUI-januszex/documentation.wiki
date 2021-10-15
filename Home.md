@@ -1,1 +1,1 @@
-Welcome to the documentation wiki!
+It's only a simple project. This wiki is mainly for the project's developers.
