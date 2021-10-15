@@ -64,7 +64,7 @@ Disables or enables given parcel type.
 Request param: id
 Request body:
 `{
-isActive:boolean,
+isActive:boolean
 }`
 ### Response
 empty body
@@ -75,5 +75,5 @@ Return count of parcels with the given type
 Request param: id
 ### Response
 `{ 
-count:integer($int64),
+count:integer($int64)
 }`
