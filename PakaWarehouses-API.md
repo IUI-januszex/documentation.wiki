@@ -1,43 +1,45 @@
-# Parcel type
-## GET /api/parcel-type
+# WAREHOUSES
+## GET /api/GlobalWarehouse
 ### Args
 no args
 ### Response
-`{[
-description:string, 
-id:integer($int64),
-isActive:boolean,
-name:string,
-price:number
-]}`
+`[{
+    "idGlobalWarehouse":int,
+    "city":string,
+    "street":string,
+    "number":string,
+    "postalCode":string
+}]`
 
-## GET /api/parcel-type/{id}
+## GET /api/GlobalWarehouse/{id}
 ### Args
 Request param: id
 ### Response
-`{ 
-description:string, 
-id:integer($int64),
-isActive:boolean,
-name:string,
-price:number
-}`
+`[{
+    "idGlobalWarehouse":int,
+    "city":string,
+    "street":string,
+    "number":string,
+    "postalCode":string
+}]`
 
-## POST /api/parcel-type
+## POST /api/GlobalWarehouse
 ### Args
 Request body: \
 `{
-name:string,
-description:string,
-price:number
+    "idGlobalWarehouse":int,
+    "city":string,
+    "street":string,
+    "number":string,
+    "postalCode":string
 }`
 ### Response
-`{ 
-description:string, 
-id:integer($int64),
-isActive:boolean,
-name:string,
-price:number
+`{
+    "idGlobalWarehouse":int,
+    "city":string,
+    "street":string,
+    "number":string,
+    "postalCode":string
 }`
 
 ## PUT /api/parcel-type/{id}
@@ -45,35 +47,35 @@ price:number
 Request param: id \
 Request body: \
 `{
-name:string,
-description:string,
-price:number
+    "idGlobalWarehouse":int,
+    "city":string,
+    "street":string,
+    "number":string,
+    "postalCode":string
 }`
 ### Response
-empty body
+`{
+    "idGlobalWarehouse":int,
+    "city":string,
+    "street":string,
+    "number":string,
+    "postalCode":string
+}`
 
-## DELETE /api/parcel-type/{id}
+## DELETE /api/GlobalWarehouse
 ### Args
-Request param: id
+no args
 ### Response
-empty body
+{	
+	"count":int,
+	'message': 'LocalWarehouse have been removed'
+}
 
-## PUT /api/parcel-type/{id}/change-state
-Disables or enables given parcel type.
+## DELETE /api/GlobalWarehouse/{id}
 ### Args
 Request param: id \
 Request body: \
+### Response
 `{
-isActive:boolean
-}`
-### Response
-empty body
-
-## GET /api/parcel-type/{id}/parcel-count
-Returns count of parcels with the given type
-### Args
-Request param: id
-### Response
-`{ 
-count:integer($int64)
+	'message': 'globalWarehouse have been removed'
 }`
