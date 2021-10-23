@@ -15,13 +15,13 @@ no args
 ### Args
 Request param: id
 ### Response
-`[{
+`{
     "idGlobalWarehouse":int,
     "city":string,
     "street":string,
     "number":string,
     "postalCode":string
-}]`
+}`
 
 ## POST /api/GlobalWarehouse
 ### Args
