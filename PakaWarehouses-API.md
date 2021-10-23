@@ -66,15 +66,14 @@ Request body: \
 ### Args
 no args
 ### Response
-{	
+`{	
 	"count":int,
 	'message': 'LocalWarehouse have been removed'
-}
+}`
 
 ## DELETE /api/GlobalWarehouse/{id}
 ### Args
 Request param: id \
-Request body: \
 ### Response
 `{
 	'message': 'globalWarehouse have been removed'
