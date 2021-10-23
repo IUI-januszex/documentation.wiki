@@ -231,3 +231,33 @@ Request param: id
 `{
 	'message': 'rangePostalCode have been removed'
 }`
+
+
+# TRACK
+## GET /api/getWarehouseFromCode
+### Args
+Request body:
+`{
+    "postalCode":string
+}`
+### Response
+`{
+    "idLocalWarehouse":int
+}`
+
+
+## GET /api/getTrack
+### Args
+Request body:
+`{
+    "postalCodeSource":string,
+    "postalCodeDestination":string,
+	
+}`
+### Response
+`{
+	"idLocalWarehouseSource":int,
+	"idGlobalWarehouse1":int,
+	"idGloablWarehouse2":int,
+	"idLocalWarehouseDestination":int
+}`
