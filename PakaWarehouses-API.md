@@ -1,4 +1,6 @@
-# WAREHOUSES
+**# WAREHOUSES**
+
+# GLOBAL WAREHOUSES
 ## GET /api/GlobalWarehouse
 ### Args
 no args
@@ -68,7 +70,7 @@ no args
 ### Response
 `{	
 	"count":int,
-	'message': 'LocalWarehouse have been removed'
+	'message': 'globalWarehouse have been removed'
 }`
 
 ## DELETE /api/GlobalWarehouse/{id}
@@ -80,7 +82,7 @@ Request param: id \
 }`
 
 
-# WAREHOUSES
+# LOCAL WAREHOUSES
 ## GET /api/LocalWarehouse
 ### Args
 no args
@@ -156,7 +158,7 @@ no args
 ### Response
 `{	
 	"count":int,
-	'message': 'LocalWarehouse have been removed'
+	'message': 'localWarehouse have been removed'
 }`
 
 ## DELETE /api/LocalWarehouse/{id}
@@ -165,4 +167,67 @@ Request param: id \
 ### Response
 `{
 	'message': 'localWarehouse have been removed'
+}`
+
+# RANGE POSTALCODE
+## GET /api/RangePostalCode
+### Args
+no args
+### Response
+`[{
+    "idRangePostalCode":string,
+    "idLocalWarehouse":int
+}]`
+
+## GET /api/RangePostalCode/{id}
+### Args
+Request param: id
+### Response
+`{
+    "idRangePostalCode":string,
+    "idLocalWarehouse":int
+}`
+
+## POST /api/RangePostalCode
+### Args
+Request body:
+`{
+    "idRangePostalCode":string,
+    "idLocalWarehouse":int
+}`
+### Response
+`{
+    "idRangePostalCode":string,
+    "idLocalWarehouse":int
+}`
+
+## PUT /api/RangePostalCode/{id}
+### Args
+Request param: id 
+Request body: 
+`{
+    "idRangePostalCode":string,
+    "idLocalWarehouse":int
+}`
+### Response
+`{
+    "idRangePostalCode":string,
+    "idLocalWarehouse":int
+}`
+
+## DELETE /api/RangePostalCode
+### Args
+no args
+### Response
+`{	
+	"count":int,
+	'message': 'rangePostalCode have been removed'
+}`
+
+## DELETE /api/RangePostalCode/{id}
+### Args
+Request param: id 
+### Response
+`{
+	'message': 'rangePostalCode have been removed'
 }`
