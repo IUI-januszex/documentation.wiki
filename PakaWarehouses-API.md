@@ -75,7 +75,7 @@ no args
 
 ## DELETE /api/GlobalWarehouse/{id}
 ### Args
-Request param: id \
+Request param: id 
 ### Response
 `{
 	'message': 'globalWarehouse have been removed'
@@ -111,7 +111,7 @@ Request param: id
 
 ## POST /api/LocalWarehouse
 ### Args
-Request body:
+Request body: \
 `{
     "idLocalWarehouse":int,
     "city":string,
@@ -248,11 +248,10 @@ Request body:
 
 ## GET /api/getTrack
 ### Args
-Request body:
+Request body: \
 `{
     "postalCodeSource":string,
-    "postalCodeDestination":string,
-	
+    "postalCodeDestination":string,	
 }`
 ### Response
 `{
