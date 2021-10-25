@@ -1,3 +1,7 @@
+#Cel systemu
+Celem projektu jest stworzenie systemu wspomagjącego pracę firmy kurierskiej. Wliczając w to zarządzanie pracownikami, siecią magazynów, przepływem przesyłek i zmianą ich stanów. A także przypisywaniem przesyłek kurierom. System ma pozwolić także na rejestracje klientom i umożliwać im nadawanie przesłek on-line.
+
+
 # Ogólne założenia
 - jednolity opis błędów! (kod błędu (pomijając kod http), treść, czas wystąpienia, gdzie (jaki komponent)
 
