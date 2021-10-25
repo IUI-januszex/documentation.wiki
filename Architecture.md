@@ -4,3 +4,5 @@
 * PakaFlow & PakaGuiApi- Dawid Szymkiewicz
 * PakaUsers- Kaja Wieczorek
 * PakaWarehouse & PakaNotification- Michał Zawadzki
+
+Data base- PostgreSQL
