@@ -5,4 +5,4 @@
 * PakaUsers- Kaja Wieczorek
 * PakaWarehouse & PakaNotification- Michał Zawadzki
 
-Data base- PostgreSQL
+Database- PostgreSQL
