@@ -10,7 +10,8 @@ no args
     "city":string,
     "street":string,
     "number":string,
-    "postalCode":string
+    "postalCode":string,
+    "active":bool
 }]`
 
 ## GET /api/GlobalWarehouse/{id}
@@ -22,7 +23,8 @@ Request param: id
     "city":string,
     "street":string,
     "number":string,
-    "postalCode":string
+    "postalCode":string,
+    "active":bool
 }`
 
 ## POST /api/GlobalWarehouse
@@ -33,7 +35,8 @@ Request body: \
     "city":string,
     "street":string,
     "number":string,
-    "postalCode":string
+    "postalCode":string,
+    "active":bool
 }`
 ### Response
 `{
@@ -41,7 +44,8 @@ Request body: \
     "city":string,
     "street":string,
     "number":string,
-    "postalCode":string
+    "postalCode":string,
+    "active":bool
 }`
 
 ## PUT /api/GlobalWarehouse/{id}
@@ -53,7 +57,8 @@ Request body: \
     "city":string,
     "street":string,
     "number":string,
-    "postalCode":string
+    "postalCode":string,
+    "active":bool
 }`
 ### Response
 `{
@@ -61,7 +66,8 @@ Request body: \
     "city":string,
     "street":string,
     "number":string,
-    "postalCode":string
+    "postalCode":string,
+    "active":bool
 }`
 
 ## DELETE /api/GlobalWarehouse
@@ -93,7 +99,8 @@ no args
     "street":string,
     "number":string,
     "postalCode":string,
-	"idGlobalWarehouse":int
+    "idGlobalWarehouse":int,
+    "active":bool
 }]`
 
 ## GET /api/LocalWarehouse/{id}
@@ -106,7 +113,8 @@ Request param: id
     "street":string,
     "number":string,
     "postalCode":string,
-	"idGlobalWarehouse":int
+	"idGlobalWarehouse":int,
+    "active":bool
 }`
 
 ## POST /api/LocalWarehouse
@@ -118,7 +126,8 @@ Request body: \
     "street":string,
     "number":string,
     "postalCode":string,
-	"idGlobalWarehouse":int
+	"idGlobalWarehouse":int,
+    "active":bool
 }`
 ### Response
 `{
@@ -127,7 +136,8 @@ Request body: \
     "street":string,
     "number":string,
     "postalCode":string,
-	"idGlobalWarehouse":int
+	"idGlobalWarehouse":int,
+    "active":bool
 }`
 
 ## PUT /api/LocalWarehouse/{id}
@@ -140,7 +150,8 @@ Request body:
     "street":string,
     "number":string,
     "postalCode":string,
-	"idGlobalWarehouse":int
+	"idGlobalWarehouse":int,
+    "active":bool
 }`
 ### Response
 `{
@@ -149,7 +160,8 @@ Request body:
     "street":string,
     "number":string,
     "postalCode":string,
-	"idGlobalWarehouse":int
+	"idGlobalWarehouse":int,
+    "active":bool
 }`
 
 ## DELETE /api/LocalWarehouse
