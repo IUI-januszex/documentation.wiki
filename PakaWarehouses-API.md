@@ -87,6 +87,18 @@ Request param: id
 	'message': 'globalWarehouse have been removed'
 }`
 
+## GET /api/globalWarehouseFilter/field=value
+### Args
+filed,value
+### Response
+`[{
+    "idGlobalWarehouse":int,
+    "city":string,
+    "street":string,
+    "number":string,
+    "postalCode":string,
+    "active":bool
+}]`
 
 # LOCAL WAREHOUSES
 ## GET /api/LocalWarehouse
@@ -180,6 +192,22 @@ Request param: id \
 `{
 	'message': 'localWarehouse have been removed'
 }`
+
+
+
+## GET /api/localWarehouseFilter/field=value
+### Args
+filed,value
+### Response
+`[{
+    "idLocalWarehouse":int,
+    "city":string,
+    "street":string,
+    "number":string,
+    "postalCode":string,
+    "active":bool,
+    "idGlobalWarehouse":int
+}]`
 
 # RANGE POSTALCODE
 ## GET /api/RangePostalCode
