@@ -6,7 +6,7 @@
 no args
 ### Response
 `[{
-    "idGlobalWarehouse":int,
+    "idWarehouse":int,
     "city":string,
     "street":string,
     "number":string,
@@ -19,7 +19,7 @@ no args
 Request param: id
 ### Response
 `{
-    "idGlobalWarehouse":int,
+    "idWarehouse":int,
     "city":string,
     "street":string,
     "number":string,
@@ -31,7 +31,7 @@ Request param: id
 ### Args
 Request body: \
 `{
-    "idGlobalWarehouse":int,
+    "idWarehouse":int,
     "city":string,
     "street":string,
     "number":string,
@@ -40,7 +40,7 @@ Request body: \
 }`
 ### Response
 `{
-    "idGlobalWarehouse":int,
+    "idWarehouse":int,
     "city":string,
     "street":string,
     "number":string,
@@ -53,7 +53,7 @@ Request body: \
 Request param: id \
 Request body: \
 `{
-    "idGlobalWarehouse":int,
+    "idWarehouse":int,
     "city":string,
     "street":string,
     "number":string,
