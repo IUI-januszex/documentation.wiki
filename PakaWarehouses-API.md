@@ -62,7 +62,7 @@ Request body: \
 }`
 ### Response
 `{
-    "idGlobalWarehouse":int,
+    "idWarehouse":int,
     "city":string,
     "street":string,
     "number":string,
@@ -92,7 +92,7 @@ Request param: id
 filed,value
 ### Response
 `[{
-    "idGlobalWarehouse":int,
+    "idWarehouse":int,
     "city":string,
     "street":string,
     "number":string,
@@ -106,7 +106,7 @@ filed,value
 no args
 ### Response
 `[{
-    "idLocalWarehouse":int,
+    "idWarehouse":int,
     "city":string,
     "street":string,
     "number":string,
@@ -120,7 +120,7 @@ no args
 Request param: id
 ### Response
 `{
-    "idLocalWarehouse":int,
+    "idWarehouse":int,
     "city":string,
     "street":string,
     "number":string,
@@ -133,7 +133,7 @@ Request param: id
 ### Args
 Request body: \
 `{
-    "idLocalWarehouse":int,
+    "idWarehouse":int,
     "city":string,
     "street":string,
     "number":string,
@@ -143,7 +143,7 @@ Request body: \
 }`
 ### Response
 `{
-    "idLocalWarehouse":int,
+    "idWarehouse":int,
     "city":string,
     "street":string,
     "number":string,
@@ -157,7 +157,7 @@ Request body: \
 Request param: id 
 Request body: 
 `{
-    "idLocalWarehouse":int,
+    "idWarehouse":int,
     "city":string,
     "street":string,
     "number":string,
@@ -167,7 +167,7 @@ Request body:
 }`
 ### Response
 `{
-    "idLocalWarehouse":int,
+    "idWarehouse":int,
     "city":string,
     "street":string,
     "number":string,
@@ -200,7 +200,7 @@ Request param: id \
 filed,value
 ### Response
 `[{
-    "idLocalWarehouse":int,
+    "idWarehouse":int,
     "city":string,
     "street":string,
     "number":string,
@@ -216,7 +216,7 @@ no args
 ### Response
 `[{
     "idRangePostalCode":string,
-    "idLocalWarehouse":int
+    "idWarehouse":int
 }]`
 
 ## GET /api/RangePostalCode/{id}
@@ -225,7 +225,7 @@ Request param: id
 ### Response
 `{
     "idRangePostalCode":string,
-    "idLocalWarehouse":int
+    "idWarehouse":int
 }`
 
 ## POST /api/RangePostalCode
@@ -233,12 +233,12 @@ Request param: id
 Request body:
 `{
     "idRangePostalCode":string,
-    "idLocalWarehouse":int
+    "idWarehouse":int
 }`
 ### Response
 `{
     "idRangePostalCode":string,
-    "idLocalWarehouse":int
+    "idWarehouse":int
 }`
 
 ## PUT /api/RangePostalCode/{id}
@@ -247,12 +247,12 @@ Request param: id
 Request body: 
 `{
     "idRangePostalCode":string,
-    "idLocalWarehouse":int
+    "idWarehouse":int
 }`
 ### Response
 `{
     "idRangePostalCode":string,
-    "idLocalWarehouse":int
+    "idWarehouse":int
 }`
 
 ## DELETE /api/RangePostalCode
@@ -282,7 +282,7 @@ Request body:
 }`
 ### Response
 `{
-    "idLocalWarehouse":int
+    "idWarehouse":int
 }`
 
 
@@ -297,6 +297,6 @@ Request body: \
 `{
 	"idLocalWarehouseSource":int,
 	"idGlobalWarehouse1":int,
-	"idGloablWarehouse2":int,
+	"idGlobalWarehouse2":int,
 	"idLocalWarehouseDestination":int
 }`
