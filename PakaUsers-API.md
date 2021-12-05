@@ -183,9 +183,6 @@ salary: decimal
 ## DELETE ​/api​/user​/{id}
 ### Args
 Request param: id
-
-### Args
-no args
 Request body: \
 ### Response
 noContent
