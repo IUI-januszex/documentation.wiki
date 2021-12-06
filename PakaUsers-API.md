@@ -1,4 +1,4 @@
-** # Users **
+# Users
 
 # Authenticate
 ## POST/api/authenticate/login
