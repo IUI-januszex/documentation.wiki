@@ -126,7 +126,7 @@ salary: decimal
 # User
 ## GET api/user
 ### Args
-no args \
+no args
 ### Response
 `{[
 id: string,
@@ -138,7 +138,7 @@ userType: int
 
 ## GET ​/api​/user​/{id}
 ### Args
-Request param: id \
+Request param: id
 ### Response
 `{
 id: string,
