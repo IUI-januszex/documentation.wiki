@@ -42,7 +42,7 @@ userType: int
 # Courier
 ## POST /api​/courier
 ### Args
-no args
+no args \
 Request body: \
 `{
 userName: string,
@@ -72,7 +72,7 @@ salary: decimal
 # IndividualClient
 ## POST /api​/individual-client
 ### Args
-no args
+no args \
 Request body: \
 `{
 userName: string,
@@ -96,7 +96,7 @@ userType: int
 # Logistician
 ## POST ​/api​/logistician
 ### Args
-no args
+no args \
 Request body: \
 `{
 userName: string,
@@ -126,7 +126,7 @@ salary: decimal
 # User
 ## GET api/user
 ### Args
-no args
+no args \
 ### Response
 `{[
 id: string,
@@ -138,7 +138,7 @@ userType: int
 
 ## GET ​/api​/user​/{id}
 ### Args
-Request param: id
+Request param: id \
 ### Response
 `{
 id: string,
@@ -146,8 +146,8 @@ userName: string,
 email: email,
 isActive: bool,
 userType: int
-}`
-or
+}` \
+or \
 `{
 id: string,
 userName: string,
@@ -156,8 +156,8 @@ isActive: bool,
 userType: int,
 companyName: string,
 nip: string,
-}`
-or
+}` \
+or \
 `{
 id: string,
 userName: string,
@@ -166,8 +166,8 @@ isActive: bool,
 userType: int,
 name: string,
 surname: string
-}`
-or
+}` \
+or \
 `{
 id: string,
 userName: string,
@@ -181,7 +181,7 @@ salary: decimal
 
 ## DELETE ​/api​/user​/{id}
 ### Args
-Request param: id
+Request param: id \
 Request body: \
 ### Response
 noContent
@@ -196,8 +196,8 @@ userName: string,
 email: email,
 isActive: bool,
 userType: int
-}`
-or
+}` \
+or \
 `{
 id: string,
 userName: string,
@@ -206,8 +206,8 @@ isActive: bool,
 userType: int,
 companyName: string,
 nip: string,
-}`
-or
+}` \
+or \
 `{
 id: string,
 userName: string,
@@ -216,8 +216,8 @@ isActive: bool,
 userType: int,
 name: string,
 surname: string
-}`
-or
+}` \
+or \
 `{
 id: string,
 userName: string,
@@ -245,8 +245,8 @@ userName: string,
 email: email,
 isActive: bool,
 userType: int
-}`
-or
+}` \
+or \
 `{
 id: string,
 userName: string,
@@ -255,8 +255,8 @@ isActive: bool,
 userType: int,
 companyName: string,
 nip: string,
-}`
-or
+}` \
+or \
 `{
 id: string,
 userName: string,
@@ -265,8 +265,8 @@ isActive: bool,
 userType: int,
 name: string,
 surname: string
-}`
-or
+}` \
+or \
 `{
 id: string,
 userName: string,
@@ -280,7 +280,7 @@ salary: decimal
 
 ## POST ​/api​/user​/me​/address-book
 ### Args
-no args
+no args \
 Request body: \
 `{
 addressName: string,
@@ -324,7 +324,7 @@ flatNumber: string
 
 ## PUT ​/activate-user​/{id}
 ### Args
-Request param: id
+Request param: id \
 Request body: \
 `{
 isActive: bool
