@@ -1,4 +1,4 @@
-# Users
+# PakaUsers
 
 # Authenticate
 ## POST/api/authenticate/login
