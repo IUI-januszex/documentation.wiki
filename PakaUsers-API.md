@@ -15,7 +15,7 @@ token: string,
 expiration: DateTime
 }`
 
-#BusinessClient
+# BusinessClient
 ## POST /api​/business-client
 ### Args
 no args
@@ -39,7 +39,7 @@ isActive: bool,
 userType: int
 }`
 
-#Courier
+# Courier
 ## POST /api​/courier
 ### Args
 no args
@@ -69,7 +69,7 @@ warehouseType: string,
 salary: decimal
 }`
 
-#IndividualClient
+# IndividualClient
 ## POST /api​/individual-client
 ### Args
 no args
@@ -93,7 +93,7 @@ isActive: bool,
 userType: int
 }`
 
-#Logistician
+# Logistician
 ## POST ​/api​/logistician
 ### Args
 no args
@@ -123,7 +123,7 @@ warehouseType: string,
 salary: decimal
 }`
 
-#User
+# User
 ## GET api/user
 ### Args
 no args
@@ -136,7 +136,6 @@ isActive: bool,
 userType: int
 ]}`
 
-#User
 ## GET ​/api​/user​/{id}
 ### Args
 Request param: id
