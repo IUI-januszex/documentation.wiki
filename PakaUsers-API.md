@@ -3,10 +3,10 @@
 # Authenticate
 ## POST/api/authenticate/login
 ### Args
-no args
+no args \
 Request body: \
 `{
-userName: string
+userName: string,
 password: string
 }`
 ### Response
@@ -18,7 +18,7 @@ expiration: DateTime
 # BusinessClient
 ## POST /api​/business-client
 ### Args
-no args
+no args \
 Request body: \
 `{
 userName: string,
