@@ -31,7 +31,6 @@ Request param: id
 ### Args
 Request body: \
 `{
-    "idWarehouse":int,
     "city":string,
     "street":string,
     "number":string,
@@ -53,7 +52,6 @@ Request body: \
 Request param: id \
 Request body: \
 `{
-    "idWarehouse":int,
     "city":string,
     "street":string,
     "number":string,
@@ -125,7 +123,7 @@ Request param: id
     "street":string,
     "number":string,
     "postalCode":string,
-	"idGlobalWarehouse":int,
+    "idGlobalWarehouse":int,
     "active":bool
 }`
 
@@ -133,12 +131,11 @@ Request param: id
 ### Args
 Request body: \
 `{
-    "idWarehouse":int,
     "city":string,
     "street":string,
     "number":string,
     "postalCode":string,
-	"idGlobalWarehouse":int,
+    "idGlobalWarehouse":int,
     "active":bool
 }`
 ### Response
@@ -148,7 +145,7 @@ Request body: \
     "street":string,
     "number":string,
     "postalCode":string,
-	"idGlobalWarehouse":int,
+    "idGlobalWarehouse":int,
     "active":bool
 }`
 
@@ -157,12 +154,11 @@ Request body: \
 Request param: id 
 Request body: 
 `{
-    "idWarehouse":int,
     "city":string,
     "street":string,
     "number":string,
     "postalCode":string,
-	"idGlobalWarehouse":int,
+    "idGlobalWarehouse":int,
     "active":bool
 }`
 ### Response
@@ -172,7 +168,7 @@ Request body:
     "street":string,
     "number":string,
     "postalCode":string,
-	"idGlobalWarehouse":int,
+    "idGlobalWarehouse":int,
     "active":bool
 }`
 
