@@ -34,10 +34,10 @@ Z reguły wystarczy podawanie samej nazwy czyli aby zainstalować przykładowo p
 PS C:\Users\micha> python -m pip list
 Package                       Version
 ----------------------------- ------------
-absl-py                       0.12.0
-alabaster                     0.7.12
-amqp                          5.0.6
-appdirs                       1.4.4
+absl-py                       0.12.0<br/>
+alabaster                     0.7.12<br/>
+amqp                          5.0.6<br/>
+appdirs                       1.4.4<br/>
 asgiref                       3.4.1
 astunparse                    1.6.3
 audioread                     2.1.9
