@@ -28,7 +28,7 @@ Na 99% będą wyświetlały się błędy typu "No module named ******", gdzie **
 # #9. 
 UWAGA, WYJĄTEK!!!! Dla błędu "No module jwt" używamy polecenia "pip intstall PyJwt" a nie "pip intstall jwt"
 # #10. 
-Z reguły wystarczy podawanie samej nazwy czyli aby zainstalować przykładowo pakiet pandas należy użyć polecenia "pip install pandas", ale jak ktoś by bardzo chciał to poniżej jest lista moich wszystkich pakietów i ich wersji (nie wszystkie pakiety są potrzebne do tego projektu, są to po prostu wszystkie moje pakiety)
+Z reguły wystarczy podawanie samej nazwy czyli aby zainstalować przykładowo pakiet pandas należy użyć polecenia "pip install pandas", ale jak ktoś by bardzo chciał to poniżej jest lista moich wszystkich pakietów i ich wersji (nie wszystkie pakiety są potrzebne do tego projektu, są to po prostu wszystkie moje pakiety)<br>
 PS C:\Users\micha> python -m pip list<br>
 Package                       Version<br>
 absl-py                       0.12.0<br>
