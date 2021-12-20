@@ -185,7 +185,7 @@ Request param: id
 ### Response
 noContent
 
-## GET ​/email​/{email}
+## GET api/user​/email​/{email}
 ### Args
 Request param: email
 ### Response
@@ -228,13 +228,13 @@ warehouseType: string,
 salary: decimal
 }`
 
-## PUT ​/anonymize​/{id}
+## PUT api/user​/anonymize​/{id}
 ### Args
 Request param: id
 ### Response
 empty body
 
-## GET /user/me
+## GET api/user/me
 ### Args
 no args
 ### Response
@@ -305,7 +305,7 @@ buildingNumber: string,
 flatNumber: string
 }`
 
-## GET ​/me​/address-book
+## GET ​api/user/me​/address-book
 ### Args
 no args
 ### Response
@@ -321,7 +321,7 @@ buildingNumber: string,
 flatNumber: string
 ]}`
 
-## PUT ​/activate-user​/{id}
+## PUT ​api/user/activate-user​/{id}
 ### Args
 Request param: id \
 Request body: \
@@ -332,7 +332,7 @@ isActive: bool
 empty body
 
 # Warehouse
-## GET ​/logisticians​/{id}
+## GET ​api/warehouse/logisticians​/{id}
 ### Args
 Request param: id
 ### Response
@@ -349,7 +349,7 @@ isActive: bool,
 userType: int
 ]}`
 
-## GET ​/couriers/{id}
+## GET ​api/warehouse/couriers/{id}
 ### Args
 Request param: id
 ### Response
