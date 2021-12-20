@@ -310,7 +310,7 @@ flatNumber: string
 no args
 ### Response
 `{[
-personId: string,
+id: int,
 addressName: string,
 personalities: string,
 email: email,
@@ -318,7 +318,9 @@ city: string,
 street: string,
 postalCode: string,
 buildingNumber: string,
-flatNumber: string
+flatNumber: string,
+businessClientId: string,
+clientId: string
 ]}`
 
 ## PUT ​api/user/activate-user​/{id}
