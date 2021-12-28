@@ -1,4 +1,4 @@
-Pierwszy rodzaj odpowiedzi:\
+Pierwszy rodzaj odpowiedzi:
 ```json
 {
   "timestamp": "2021-12-28T16:02:49.2728377+01:00",
@@ -6,7 +6,7 @@ Pierwszy rodzaj odpowiedzi:\
 }
 ```
 
-Drugi:\
+Drugi:
 ```json
 {
   "type": "https://tools.ietf.org/html/rfc7231#section-6.5.1",
